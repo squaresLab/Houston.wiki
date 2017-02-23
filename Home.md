@@ -23,3 +23,4 @@ We can measure pose accuracy at any given point by comparing the believed robot 
 * there's also an `amcl_pose`
 * how can we fetch the ground truth pose from Gazebo using Python?
 * if the robot is moving, there's always going to be a delta between the believed and ground truth pose, even if the believed position is perfectly accurate, since the robot keeps moving between the two measurements.
+* the standard TurtleBot suffers from sensor drift. The longer it runs for and the further it moves, the delta between its odometry and the ground truth will increase. In practice, we can tackle this through the use of an extended Kalmann filter.
