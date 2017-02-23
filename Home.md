@@ -2,6 +2,6 @@
 
 * robot must not collide with any objects (binary COLLISION objective)
 
-Accuracy:
+### Quality Attributes
 
-* what is the delta between the robot's believed position and its actual position (upon reaching the goal).
+* **accuracy:** what is the delta between the robot's believed position and its actual position (upon reaching the goal).
