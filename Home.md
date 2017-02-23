@@ -37,3 +37,11 @@ How close to the goal did you come?
 ##### Collisions
 
 We need a way to detect and record collisions between the robot and physical objects.
+
+### Outcomes
+
+Best described using an algebraic data-type.
+
+* Crashed
+* TimedOut
+* ReachedGoal with quality attributes
