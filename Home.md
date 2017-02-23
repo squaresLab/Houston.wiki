@@ -33,3 +33,7 @@ How close to the goal did you come?
 
 * the shortest Euclidean distance doesn't necessarily correspond to the shortest distance that would need to be travelled by the robot.
 * if target X were in the corner of a room, we would be closer to X were we in the corner of the adjoining room, rather than a few meters away in the same room.
+
+##### Collisions
+
+We need a way to detect and record collisions between the robot and physical objects.
