@@ -18,6 +18,6 @@ Perhaps it makes sense to describe missions using either an XML or JSON format?
 
 #### Accuracy
 
-We can measure pose accuracy at any given point by comparing the robot pose (provided to us by Gazebo: ) to its odometry (usually provided by the /odom topic as nav_msgs/Odometry).
+We can measure pose accuracy at any given point by comparing the believed robot pose (provided to /odom) to the ground truth pose (which we can fetch from Gazebo).
 
 * there's also an `amcl_pose`
