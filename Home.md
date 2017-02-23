@@ -5,3 +5,9 @@
 ### Quality Attributes
 
 * **accuracy:** what is the delta between the robot's believed position and its actual position (upon reaching the goal).
+
+### Parameters
+
+* provide a default configuration for the robot
+* provide a world file (and its associated map file)
+* specify the spawn point for the robot within the world
