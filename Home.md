@@ -8,6 +8,8 @@
 
 ### Parameters
 
+Perhaps it makes sense to describe missions using either an XML or JSON format?
+
 * provide a default configuration for the robot
 * provide a world file (and its associated map file)
 * specify the spawn point for the robot within the world
