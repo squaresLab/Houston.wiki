@@ -27,4 +27,6 @@ We can measure pose accuracy at any given point by comparing the believed robot 
 
 If we only want to measure the difference at a single point within the program, we may be able to use the ` wait_for_message` functionality within rospy. Otherwise, we could set up a continuous monitoring node that observes both the ground truth and believed position and records them (or their differences) to file.
 
-##### 
+##### Proximity
+
+How close to the goal did you come?
