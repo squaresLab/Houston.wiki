@@ -21,3 +21,5 @@ Perhaps it makes sense to describe missions using either an XML or JSON format?
 We can measure pose accuracy at any given point by comparing the believed robot pose (provided to /odom) to the ground truth pose (which we can fetch from Gazebo).
 
 * there's also an `amcl_pose`
+* how can we fetch the ground truth pose from Gazebo using Python?
+* if the robot is moving, there's always going to be a delta between the believed and ground truth pose, even if the believed position is perfectly accurate, since the robot keeps moving between the two measurements.
