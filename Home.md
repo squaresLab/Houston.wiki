@@ -45,3 +45,9 @@ Best described using an algebraic data-type.
 * Crashed
 * TimedOut
 * ReachedGoal with quality attributes (time, distance to goal, positional accuracy)
+
+# Possible Missions
+
+* Find the pizza
+* Find all of the pizzas
+* Escape from the nasty robot
