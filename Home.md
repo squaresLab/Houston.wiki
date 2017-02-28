@@ -36,7 +36,7 @@ How close to the goal did you come?
 
 ##### Collisions
 
-We need a way to detect and record collisions between the robot and physical objects.
+We need a way to detect and record collisions between the robot and physical objects. For now, we're using the TurtleBot's bumper sensors to detect a collision, although this is far from ideal. These sensors aren't entirely trustworthy, especially when one perturbs the system.
 
 ### Outcomes
 
@@ -44,4 +44,4 @@ Best described using an algebraic data-type.
 
 * Crashed
 * TimedOut
-* ReachedGoal with quality attributes
+* ReachedGoal with quality attributes (time, distance to goal, positional accuracy)
