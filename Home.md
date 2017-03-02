@@ -51,3 +51,5 @@ Best described using an algebraic data-type.
 * Find the pizza
 * Find all of the pizzas
 * Escape from the nasty robot
+
+# JSON Mission Format
